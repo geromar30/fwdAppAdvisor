@@ -1,0 +1,7 @@
+{
+  "name": "FWD Guro-Kalinga Advisor App",
+  "description": "A life insurance app specifically designed for Filipino teachers, featuring Ani, a gentle and persuasive AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
